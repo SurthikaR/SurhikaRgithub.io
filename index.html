@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surthika R | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation Menu -->
+    <nav class="navbar">
+        <div class="nav-brand">Surthika R</div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="parallax-wrapper">
+        <header class="parallax-group intro-section" id="home">
+            <div class="parallax-layer base-layer">
+                <div class="content-box">
+                    <h1>Surthika R</h1>
+                    <h2>B.E (ECE)</h2>
+                    <p>St. Joseph's College of Engineering</p>
+                </div>
+            </div>
+            <div class="parallax-layer back-layer"></div>
+        </header>
+
+        <section class="parallax-group content-section">
+            <div class="parallax-layer base-layer">
+                <div class="container">
+                    <div class="card about" id="about">
+                        <h3>About Me</h3>
+                        <p>I am an aspiring engineer with a deep interest in <strong>VLSI</strong>,
+                            <strong>IoT</strong>, and <strong>Signals and Systems</strong>. I am passionate about
+                            leveraging technology to solve real-world problems.
+                        </p>
+                    </div>
+
+                    <div class="card education" id="education">
+                        <h3>Education</h3>
+                        <div class="edu-item">
+                            <h4>Bachelor of Engineering in Electronics and Communication Engineering</h4>
+                            <p>St. Joseph's College of Engineering</p>
+                            <p class="year">2024 - 2028</p>
+                            <p class="cgpa">CGPA: 8.86</p>
+                        </div>
+                    </div>
+
+                    <div class="card skills" id="skills">
+                        <h3>Skills</h3>
+                        <ul>
+                            <li>Basics of C Programming</li>
+                            <li>Basics of Web Development</li>
+                            <li>Sensor Interfacing</li>
+                        </ul>
+                    </div>
+
+                    <div class="card projects" id="projects">
+                        <h3>Projects</h3>
+                        <div class="project-item">
+                            <h4>IoT Based Sprinkling System</h4>
+                            <p>Developed an IoT-based sprinkling system using <strong>ESP32</strong>, <strong>soil
+                                    moisture</strong>, and <strong>DHT22 sensors</strong>. Integrated the <strong>Blynk
+                                    platform</strong> for real-time monitoring and automated water control via a relay
+                                module based on soil moisture levels.</p>
+                        </div>
+                    </div>
+
+                    <div class="card languages-tools">
+                        <div class="half">
+                            <h3>Languages</h3>
+                            <p>English, Tamil</p>
+                        </div>
+                        <div class="half">
+                            <h3>Tools</h3>
+                            <p>VS Code, GitHub</p>
+                        </div>
+                    </div>
+
+                    <div class="card contact" id="contact">
+                        <h3>Contact</h3>
+                        <p><strong>Mobile:</strong> 9361195714</p>
+                        <p><strong>Email:</strong> <a href="mailto:surthirajen41@gmail.com">surthirajen41@gmail.com</a>
+                        </p>
+                        <p><strong>LinkedIn:</strong> <a href="#">[LinkedIn Profile Link]</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Smooth scroll to sections
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                if (targetSection) {
+                    targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

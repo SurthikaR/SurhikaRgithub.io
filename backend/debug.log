@@ -1,0 +1,32 @@
+[2025-12-15T06:47:26.256Z] userController loaded. Logging system active.
+[2025-12-15T06:49:38.070Z] userController loaded. Logging system active.
+[2025-12-15T06:56:31.489Z] userController loaded. Logging system active.
+[2025-12-15T06:57:07.565Z] updateProfile called. req.userId=3, type=number
+[2025-12-15T06:57:07.566Z] Payload: username=teamlead3, role=team_lead, password=none
+[2025-12-15T06:57:07.574Z] User found: teamlead3. Proceeding to update.
+[2025-12-15T06:57:51.759Z] updateProfile called. req.userId=3, type=number
+[2025-12-15T06:57:51.760Z] Payload: username=teamlead3, role=team_lead, password=none
+[2025-12-15T06:57:51.766Z] User found: teamlead3. Proceeding to update.
+[2025-12-15T07:00:17.311Z] updateProfile called. req.userId=4, type=number
+[2025-12-15T07:00:17.312Z] Payload: username=dev1, role=developer, password=none
+[2025-12-15T07:00:17.317Z] User found: dev1. Proceeding to update.
+[2025-12-15T07:00:49.956Z] userController loaded. Logging system active.
+[2025-12-15T07:01:42.469Z] updateProfile called. req.userId=7, type=number
+[2025-12-15T07:01:42.470Z] Payload: username=devops1, role=devops, password=none
+[2025-12-15T07:01:42.477Z] User found: devops1. Proceeding to update.
+[2025-12-15T07:04:33.486Z] userController loaded. Logging system active.
+[2025-12-15T07:05:10.624Z] updateProfile called. req.userId=7, type=number
+[2025-12-15T07:05:10.625Z] Payload: username=devops1, role=devops, password=none
+[2025-12-15T07:05:10.632Z] User found: devops1. Proceeding to update.
+[2025-12-15T07:09:55.249Z] updateProfile called. req.userId=7, type=number
+[2025-12-15T07:09:55.249Z] Payload: username=devops1, role=devops, password=none
+[2025-12-15T07:09:55.251Z] User found: devops1. Proceeding to update.
+[2025-12-15T07:12:43.174Z] updateProfile called. req.userId=7, type=number
+[2025-12-15T07:12:43.175Z] Payload: username=devops1, role=devops, password=none
+[2025-12-15T07:12:43.179Z] User found: devops1. Proceeding to update.
+[2025-12-15T07:12:47.468Z] updateProfile called. req.userId=7, type=number
+[2025-12-15T07:12:47.469Z] Payload: username=devops1, role=devops, password=none
+[2025-12-15T07:12:47.471Z] User found: devops1. Proceeding to update.
+[2025-12-15T07:17:15.776Z] updateProfile called. req.userId=7, type=number
+[2025-12-15T07:17:15.777Z] Payload: username=devops1, role=devops, password=none
+[2025-12-15T07:17:15.786Z] User found: devops1. Proceeding to update.

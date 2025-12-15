@@ -1,0 +1,20 @@
+[2025-12-15T07:08:03.339Z] userController loaded. Logging system active.
+[2025-12-15T07:08:25.354Z] userController loaded. Logging system active.
+[2025-12-15T07:16:52.628Z] userController loaded. Logging system active.
+[2025-12-15T07:19:10.892Z] userController loaded. Logging system active.
+[2025-12-15T07:19:45.282Z] updateProfile called. req.userId=7, type=number [VERSION 2]
+[2025-12-15T07:19:45.283Z] Payload: username=devops1, role=devops, newPassword=******, currentPassword=******
+[2025-12-15T07:19:45.293Z] User found: devops1. Proceeding to update.
+[2025-12-15T07:19:45.342Z] Invalid current password provided
+[2025-12-15T07:20:04.324Z] updateProfile called. req.userId=7, type=number [VERSION 2]
+[2025-12-15T07:20:04.325Z] Payload: username=devops1, role=devops, newPassword=******, currentPassword=******
+[2025-12-15T07:20:04.333Z] User found: devops1. Proceeding to update.
+[2025-12-15T07:20:04.368Z] Invalid current password provided
+[2025-12-15T07:20:35.382Z] updateProfile called. req.userId=7, type=number [VERSION 2]
+[2025-12-15T07:20:35.383Z] Payload: username=devops1, role=devops, newPassword=******, currentPassword=******
+[2025-12-15T07:20:35.390Z] User found: devops1. Proceeding to update.
+[2025-12-15T07:20:35.456Z] Password updated successfully
+[2025-12-15T08:17:48.987Z] updateProfile called. req.userId=10, type=number [VERSION 2]
+[2025-12-15T08:17:48.989Z] Payload: username=admin, role=admin, newPassword=******, currentPassword=******
+[2025-12-15T08:17:48.993Z] User found: admin. Proceeding to update.
+[2025-12-15T08:17:49.116Z] Password updated successfully
